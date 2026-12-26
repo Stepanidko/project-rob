@@ -1,0 +1,51 @@
+{
+  "name": "ostrova-bpla",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Shared": {
+        "$path": "src/shared"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": {
+        "StreamingEnabled": false
+      },
+      "Camera": {
+        "$className": "Camera",
+        "$properties": {
+          "CFrame": [-1200, 320, 560, 1, 0, 0, 0, 0.881, 0.472, 0, -0.472, 0.881]
+        }
+      },
+      "Map": {
+        "$path": "src/map/Map.rbxmx"
+      }
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "ClockTime": 14.6,
+        "Brightness": 2.4,
+        "GlobalShadows": true,
+        "Technology": "Voxel"
+      }
+    }
+  }
+}

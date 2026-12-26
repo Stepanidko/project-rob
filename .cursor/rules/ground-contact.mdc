@@ -1,0 +1,10 @@
+---
+description: Grounded map objects must sit on the island surface after every map build
+alwaysApply: true
+---
+
+# Ground contact
+
+Every object that should stand on the ground must physically rest on the island or pavement surface. This includes hangars, gates, pickups, the launcher, checkpoints, and any building.
+
+After every map build, run `python tools/check_ground.py` and measure positions or raycast down from each grounded object. The bottom of the object must meet the surface: no gap, no floating, and no sinking through the ground. If a check fails, fix the placement and measure again. Repeat until every grounded object passes. Do this without asking the user.

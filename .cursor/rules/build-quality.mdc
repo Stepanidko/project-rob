@@ -1,0 +1,20 @@
+---
+description: Permanent interior and script verification rules for every future build
+alwaysApply: true
+---
+
+# Build quality verification
+
+Apply these rules to every future map build, interior change, and script change. Do not skip a building, a script, or a check. Do not ask the user to reconfirm these rules.
+
+## Interiors
+
+Every building must have a usable interior, including the bunker, hangar, tower, houses, town hall, warehouses, refinery buildings, radar, power station, headquarters, and barracks. The entrance must work. The inside must be open space with internal structure, not a solid block.
+
+Two independent agents must inspect every interior. They compare findings, argue the mismatches, and continue until they agree. An interior is not finished until both agents accept the same result. If they disagree, fix the interior and run the review again.
+
+## Scripts
+
+Recheck every script without exception, more than once, until the interaction is confirmed: the player approaches the object and the action works. This includes team choice, spawn, assembly, the laptop, launch choice, the catapult mechanism, the pickup launch mechanism, doors, prompts, defender gear, and flight.
+
+If a check fails, fix the script and recheck. Do not stop after a single pass.

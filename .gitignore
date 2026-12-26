@@ -1,0 +1,4 @@
+tools/rojo.zip
+*.rbxl
+*.rbxlx.lock
+.DS_Store

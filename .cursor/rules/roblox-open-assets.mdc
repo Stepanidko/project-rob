@@ -1,0 +1,10 @@
+---
+description: Open Roblox assets need user approval before each use
+alwaysApply: true
+---
+
+# Open Roblox repository
+
+An open Roblox repository may be used as a source of models and scripts.
+
+Before inserting any model or script from that repository into this project, ask the user and wait for approval for that specific asset. Do not reuse a previous approval for a different model or script.

@@ -1,0 +1,47 @@
+---
+description: Permanent quality checklist for every island, with no exceptions
+alwaysApply: true
+---
+
+# Island quality checklist
+
+Apply this checklist to every island and every map rebuild. Do not skip an island, an object, or a check. Do not ask the user to reconfirm these rules.
+
+## Ground contact
+
+Every object that should stand on the ground must rest on the island, pavement, or base surface with no gap, sag, floating, or sinking. This includes the hangar, gates, pickups, launcher, checkpoints, buildings, defenders, defender base, city buildings, warehouses, refinery, and bridges.
+
+After every map build, run `python tools/check_ground.py` and `python tools/check_models.py`. If any object fails, fix the placement and measure again until both checks pass.
+
+## Island scale
+
+Both islands are 1000 by 1000 studs. The distance between island centers is 2400 studs. Airport objects use medium-airport game scale: runway, taxiways, apron, hangar, gates, and tower must read as a medium airport, not a small strip.
+
+## Models
+
+Build Sokol, Korshun, Grif, the launch pickup, and the launcher from scratch. Do not reuse the old block models.
+
+- Sokol is a light UAV, Korshun a medium UAV, Grif a heavy UAV. Proportions, silhouette, and layout follow real reference photos of light, medium, and heavy fixed-wing UAVs.
+- The launch pickup follows Ford Raptor proportions: wide stance, tall tires, long hood, crew cab, short bed.
+- The launcher follows real UAV catapult proportions: long rail, carriage, and supports that reach the ground.
+- Use primitives and MeshPart with clear materials and details. Do not insert an open Roblox repository model or script unless the user has approved that specific asset.
+- After the models are built, an independent check compares each model with the reference photos and with the measured geometry. Fix mismatches before finishing.
+
+## Island 2 layout
+
+Island 2 has no machine-gun pickups and no defender start out in the open. Defenders have a separate base. The city, warehouse zone, and oil refinery are separate areas. Bridges are real bridges, with a deck, supports, and rails. A river runs through the center between the two islands.
+
+## Buildings
+
+Every building has a working entrance and an open interior with internal structure. The tower is a real control tower: shaft, cab, and a solid roof. The cab roof is not glass. Glass stays limited to windows and vision panels. Interior acceptance follows the build quality verification rules.
+
+## Labels, assembly, and launch
+
+Checkpoint labels appear only when a player approaches. The launch pickup starts with an empty rail and no drone. The drone appears only after assembly.
+
+- Sokol and Korshun may launch from the pickup or from the launcher.
+- Grif launches only from the launcher.
+
+## Start menu
+
+The start menu is a black screen with two large side buttons. Each button has a large square with the player count and the side name. A uniformed character stands left of the buttons. Hovering a side highlights its objects: red aura for attackers, blue aura for defenders. The style is minimal and dark.
